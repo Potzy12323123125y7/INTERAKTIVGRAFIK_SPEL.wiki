@@ -21,10 +21,13 @@ Min planering var att jag skulle fixa interaktionen mellan bollen och rektanglar
 ##Positiva erfarenheter
 Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
 
-Jag tycker ändå att jag har lärt mig saker under detta projekt. Jag 
+Jag tycker ändå att jag har lärt mig saker under detta projekt. Jag har också under mitt arbete försökt lösa problem och försökt hitta lösningar. Men jag har inte riktigt fått mina lösningar att fungera och därför har jag inte riktigt hunnit det jag hade velat. 
 
 ##Negativa erfarenheter
 Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
+
+Mycket har gått fel under detta projekt, jag hade glömt bort grejer och så hade jag också problemet att jag egentligen inte hade gjort något förutom planeringen 3 veckor innan uppgiften skulle varit klar. Jag vet fortfarande inte riktigt vad som hände eller varför så mycket tid försvann men så kan det gå. 
+
 ##Sammanfattning
 * Här redovisar du dina slutsatser, erfarenheter och lärdomar. 
 * Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
